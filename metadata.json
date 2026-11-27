@@ -1,0 +1,6 @@
+{
+  "name": "HAUNTED WOODS",
+  "description": "A 3D solo and online multiplayer survival horror game set in a haunted forest where players fend off ghosts with water, complete objectives, and revive fallen teammates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
